@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Invincible - Season 1</title>
+    <style>
+        body { background-color: white; font-family: Arial, sans-serif; text-align: center; }
+        .back-btn { position: absolute; top: 20px; left: 20px; padding: 10px; background: #333; color: white; text-decoration: none; border-radius: 5px; }
+        .ep-container { display: flex; flex-direction: column; align-items: center; margin-top: 80px; }
+        .ep-row { display: flex; gap: 30px; flex-wrap: wrap; justify-content: center; padding: 0 20px; }
+        .ep-card { width: 280px; cursor: pointer; transition: transform 0.2s; }
+        .ep-thumb { width: 100%; border-radius: 8px; border: 2px solid black; }
+        .ep-card:hover { transform: scale(1.05); }
+        .ep-title { margin-top: 10px; font-weight: bold; }
+        .signature { position: fixed; bottom: 10px; left: 15px; font-family: "Comic Sans MS", cursive; font-weight: bold; }
+    </style>
+</head>
+<body>
+    <a href="KAY-9(gallery).html" class="back-btn">← Back to Menu</a>
+    <h1>Invincible: Season 1</h1>
+
+    <div class="ep-container">
+        <div class="ep-row">
+            <div class="ep-card" onclick="window.location.href='player-s1e1.html'">
+                <img src="INVINCIBLE-ep1-thumb.png" class="ep-thumb" alt="Ep 1">
+                <p class="ep-title">Episode 1: It’s About Time</p>
+            </div>
+            
+            <div class="ep-card" onclick="window.location.href='player-s1e2.html'">
+                <img src="INVINCIBLE-ep2-thumb.png" class="ep-thumb" alt="Ep 2">
+                <p class="ep-title">Episode 2: Here Goes Nothing</p>
+            </div>
+
+            <div class="ep-card" onclick="window.location.href='player-s1e3.html'">
+                <img src="INVINCIBLE-ep3-thumb.png" class="ep-thumb" alt="Ep 3">
+                <p class="ep-title">Episode 3: Who You Calling Ugly?</p>
+            </div>
+        </div>
+    </div>
+
+    <div class="signature">Property of: Karn Mcleod</div>
+</body>
+</html>

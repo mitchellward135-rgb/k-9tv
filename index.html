@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KAY-9.tv Login</title>
+    <style>
+        body {
+            background-color: white;
+            font-family: Arial, sans-serif;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+            position: relative;
+        }
+
+        /* Scaling up the logo and pushing it down */
+        .logo-image {
+            margin-top: 80px; /* Pushes it down from the top */
+            max-width: 500px; /* Makes the logo bigger */
+            width: 90%;      /* Ensures it doesn't break on small phone screens */
+            height: auto; 
+            display: block;
+        }
+
+        .login-container {
+            margin-top: auto;
+            margin-bottom: auto;
+            text-align: center;
+        }
+
+        label {
+            display: block;
+            font-size: 1.2rem;
+            margin-bottom: 10px;
+        }
+
+        input[type="password"] {
+            padding: 10px;
+            font-size: 1rem;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+            width: 250px;
+        }
+
+        button {
+            display: block;
+            margin: 20px auto;
+            padding: 10px 20px;
+            cursor: pointer;
+            background-color: #333;
+            color: white;
+            border: none;
+            border-radius: 4px;
+        }
+
+        .signature {
+            position: fixed;
+            bottom: 10px;
+            left: 15px;
+            color: black;
+            font-family: "Comic Sans MS", "Comic Sans", cursive;
+            font-size: 0.9rem;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+
+    <img src="image_0.png" alt="KAY-9.tv Logo" class="logo-image">
+
+    <div class="login-container">
+        <label for="pass">password:</label>
+        <input type="password" id="pass" name="password">
+        <button onclick="checkPassword()">Enter</button>
+        <p id="error" style="color: red; display: none;">Incorrect password.</p>
+    </div>
+
+    <div class="signature">
+        Property of: Karn Mcleod
+    </div>
+
+  <script>
+    function checkPassword() {
+        const enteredPassword = document.getElementById('pass').value;
+        
+        // Updated to the new gallery file name
+        if (enteredPassword === "SaddenExemplify2") {
+            window.location.href = "KAY-9(gallery).html"; 
+        } else {
+            document.getElementById('error').style.display = 'block';
+        }
+    }
+</script>
+
+</body>
+</html>
